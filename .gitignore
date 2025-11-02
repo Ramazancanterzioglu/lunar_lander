@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Model files (large binary files)
+trained_models/**/*.zip
+trained_models/**/*.pkl
+trained_models/**/*.h5
+trained_models/**/*.ckpt
+trained_models/**/*.pt
+trained_models/**/*.pth
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+events.out.tfevents.*
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.txt.backup
+asd.txt
+
+# Keep directory structure but ignore contents
+!trained_models/.gitkeep
+!logs/.gitkeep
+
